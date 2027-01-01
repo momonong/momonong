@@ -1,0 +1,6 @@
+[project]
+name = "career-workspace"
+version = "1.1.0"
+description = "Private offline job and evidence workspace"
+requires-python = ">=3.11"
+dependencies = []

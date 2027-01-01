@@ -1,0 +1,57 @@
+{
+  "r-corning-intro": {
+    "quote": "Independently built GraphRAG retrieval to recover related documents missed by the existing semantic search system.",
+    "location": "本人陳述 · 原文第 12 行",
+    "where": "projects-page/public/sources/index.html#r-corning-intro"
+  },
+  "li-corning": {
+    "quote": "At Corning Research Center Taiwan, I independently designed and implemented a GraphRAG solution to address cross-document retrieval gaps. My work covered the Neo4j graph structure, data ingestion pipeline, and retrieval workflow, evaluated against previously reported retrieval failures.",
+    "location": "本人陳述 · 原文第 18 行",
+    "where": "projects-page/public/sources/index.html#li-corning"
+  },
+  "r-oia-role": {
+    "quote": "Lead technical development of a RAG chatbot that helps international students access university information through the Office of International Affairs' official LINE account.",
+    "location": "本人陳述 · 原文第 61 行",
+    "where": "projects-page/public/sources/index.html#r-oia-role"
+  },
+  "li-oia": {
+    "quote": "Through the NCKU OIA chatbot project, I’ve worked with university staff to clarify requirements and coordinated technical development—connecting service needs with implementation decisions.",
+    "location": "本人陳述 · 原文第 20 行",
+    "where": "projects-page/public/sources/index.html#li-oia"
+  },
+  "r-oia-users": {
+    "quote": "Coordinate five team members and OIA staff to translate service requirements into system design and development priorities for a chatbot available to approximately 1,000 registered users.",
+    "location": "本人陳述 · 原文第 63 行",
+    "where": "projects-page/public/sources/index.html#r-oia-users"
+  },
+  "r-oia-future": {
+    "quote": "Lead ongoing development of hybrid vector, BM25, and Neo4j retrieval for the service's next version.",
+    "location": "開發中 · 原文第 65 行",
+    "where": "projects-page/public/sources/index.html#r-oia-future"
+  },
+  "r-gdg": {
+    "quote": "Co-led practical NLP training and chatbot project development for the university's student developer community. Developed a curriculum in chatbot architecture, API integration, and NLP fundamentals for 15+ members, connecting technical training with the team's application development. Coordinated development with the team for an AI chatbot project that placed third in the final project showcase.",
+    "location": "本人陳述 · 原文第 20–23 行",
+    "where": "projects-page/public/sources/index.html#r-gdg"
+  },
+  "f-engine": {
+    "quote": "球館服務曾用原生 Linux Docker Engine，將網頁前端與 FastAPI 一起打包。",
+    "location": "歷史架構",
+    "where": "projects-page/editorial.json#f-engine · L17"
+  },
+  "f-registry": {
+    "quote": "府城 v1.0.0 以 Docker Hub 映像發布，正式站更新後確認應用與備份服務正常。",
+    "location": "部署摘要",
+    "where": "projects-page/editorial.json#f-registry · L18"
+  },
+  "f-features": {
+    "quote": "球館系統涵蓋會員分級、活動報名、比賽安排與資料匯出。",
+    "location": "功能摘要",
+    "where": "projects-page/editorial.json#f-features · L22"
+  },
+  "m-linux": {
+    "quote": "在原生 Linux Docker 驗收 vLLM 與 Transformers，涵蓋文字推論、工具使用和故障恢復。",
+    "location": "本機實測",
+    "where": "projects-page/editorial.json#m-linux · L24"
+  }
+}

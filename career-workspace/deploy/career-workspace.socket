@@ -1,0 +1,11 @@
+[Unit]
+Description=Career Workspace private Caddy socket
+
+[Socket]
+ListenStream=/run/career-workspace.sock
+SocketMode=0600
+SocketUser=caddy
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target
