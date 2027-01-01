@@ -1,0 +1,33 @@
+[Unit]
+Description=Career Workspace
+Requires=career-workspace.socket
+After=career-workspace.socket
+
+[Service]
+Type=exec
+WorkingDirectory=/opt/career-workspace/current
+ExecStart=/usr/bin/python3 -B -E -s hosted.py
+DynamicUser=yes
+StateDirectory=career-workspace
+StateDirectoryMode=0700
+Environment=TZ=Asia/Taipei
+UMask=0077
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=
+LockPersonality=yes
+MemoryMax=192M
+TasksMax=12
+CPUQuota=50%
+
+[Install]
+WantedBy=multi-user.target
